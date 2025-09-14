@@ -1,0 +1,16 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #F4F7FE; /* lightPrimary */
+}
+
+.dark html, .dark body, .dark #root {
+    background-color: #0c2a3e; /* navy-900 */
+}
